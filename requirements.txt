@@ -1,0 +1,12 @@
+flask>=3.0
+spacy>=3.7,<3.9
+errant==3.0.2
+lemminflect>=0.2.3
+transformers>=4.44,<5
+torch>=2.2
+sentencepiece>=0.2
+language_tool_python>=2.8
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+# English spaCy model (installed separately):  python -m spacy download en_core_web_sm

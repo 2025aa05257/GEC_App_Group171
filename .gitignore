@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+# logs / local caches
+flask.log
+*.log
+.cache/
+# OS
+.DS_Store
+Thumbs.db
