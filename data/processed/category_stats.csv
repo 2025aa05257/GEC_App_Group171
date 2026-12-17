@@ -1,0 +1,45 @@
+split,category,sentences,core_category
+eval,Spelling,262,False
+eval,Other,128,False
+eval,Capitalisation / orthography,126,False
+eval,Article and determiner,125,True
+eval,Punctuation,96,False
+eval,Singular/plural noun,82,True
+eval,Preposition,63,True
+eval,Word choice (verb),59,False
+eval,Verb form,47,False
+eval,Verb tense and aspect,40,True
+eval,Word choice (noun),36,False
+eval,Word form (morphology),35,False
+eval,Subject-verb agreement,31,True
+eval,Pronoun agreement,22,True
+eval,Word choice (adverb),19,False
+eval,Conjunction,15,False
+eval,Word choice (adjective),13,False
+eval,Contraction,11,False
+eval,Particle,10,False
+eval,Word order,8,True
+eval,Possessive,5,False
+eval,Adjective form,2,False
+train,Spelling,205,False
+train,Other,156,False
+train,Punctuation,116,False
+train,Capitalisation / orthography,101,False
+train,Article and determiner,97,True
+train,Singular/plural noun,67,True
+train,Preposition,63,True
+train,Word choice (verb),59,False
+train,Word choice (noun),40,False
+train,Verb form,39,False
+train,Verb tense and aspect,37,True
+train,Subject-verb agreement,36,True
+train,Pronoun agreement,33,True
+train,Word form (morphology),29,False
+train,Word order,21,True
+train,Word choice (adverb),19,False
+train,Conjunction,16,False
+train,Word choice (adjective),11,False
+train,Contraction,7,False
+train,Possessive,7,False
+train,Particle,4,False
+train,Adjective form,1,False
