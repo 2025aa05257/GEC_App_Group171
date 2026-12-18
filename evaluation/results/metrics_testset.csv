@@ -1,0 +1,6 @@
+Engine,engine_id,TP,FP,FN,Precision,Recall,F0.5,Det_P,Det_R,Det_F0.5,GLEU,Exact_match,Sent_P,Sent_R,Sent_F0.5,Controls,Controls_modified,Overcorrection_rate,Category_acc,Seconds
+Rule-based (spaCy rules),rules,35,1,10,0.972,0.778,0.926,1.0,0.8,0.952,0.87,0.855,1.0,0.829,0.96,14,0,0.0,0.805,0.5
+LanguageTool,languagetool,18,6,27,0.75,0.4,0.638,0.875,0.467,0.745,0.641,0.509,0.955,0.512,0.814,14,1,0.071,0.463,7.1
+T5 pretrained (raw),t5,30,1,15,0.968,0.667,0.888,1.0,0.689,0.917,0.841,0.745,1.0,0.683,0.915,14,0,0.0,0.683,0.6
+"Hybrid, no guard",hybrid_noguard,39,1,6,0.975,0.867,0.951,1.0,0.889,0.976,0.923,0.891,1.0,0.878,0.973,14,0,0.0,0.878,0.7
+Hybrid + over-correction guard,hybrid,39,1,6,0.975,0.867,0.951,1.0,0.889,0.976,0.923,0.891,1.0,0.878,0.973,14,0,0.0,0.878,5.0
