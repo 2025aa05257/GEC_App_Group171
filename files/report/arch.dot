@@ -1,0 +1,18 @@
+digraph G {
+  rankdir=TB; newrank=true; graph [fontname="Arial", fontsize=14, nodesep=0.4, ranksep=0.5, dpi=200, bgcolor="white"];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, color="#9aa4b6", fillcolor="#ffffff", margin="0.15,0.08", width=2.2];
+  edge [color="#5d6677", fontname="Arial", fontsize=10];
+  subgraph cluster_fe { label="Layer 1 - Frontend (HTML / CSS / JavaScript)"; style="rounded,filled"; fillcolor="#e7eefe"; color="#2f5bd3";
+    ui [label="Text area\nCheck Grammar / Clear"]; js [label="app.js: fetch() POST /correct\nContent-Type: application/json"]; view [label="Results view: highlights,\ncategories, explanations"];
+    {rank=same; ui; js; view} ui -> js; js -> view [label=" render"]; }
+  subgraph cluster_be { label="Layer 2 - Flask backend (app.py)"; style="rounded,filled"; fillcolor="#fff1de"; color="#c47a19";
+    api [label="POST /correct\nvalidate JSON, select engine"]; pre [label="Preprocessing: normalise,\nsentence tokenisation (spaCy)"]; out [label="JSON response: original,\nerror_category, corrected, errors[]"];
+    {rank=same; api; pre; out} api -> pre; }
+  subgraph cluster_nlp { label="Layer 3 - NLP processing engine (gec/)"; style="rounded,filled"; fillcolor="#e3f5f4"; color="#13706a";
+    parse [label="spaCy parse\n(tokens, POS, dependencies)"]; rules [label="Rule detector\n(7 error categories)"]; t5 [label="T5 GEC model\n(pretrained seq2seq)"];
+    errant [label="ERRANT alignment\n(minimal typed edits)"]; guard [label="Over-correction guard\nrule licence + GPT-2 score"]; cls [label="Classification +\nexplanations"];
+    {rank=same; parse; rules; t5} {rank=same; errant; guard; cls}
+    parse -> rules; parse -> t5 [constraint=false]; t5 -> errant; errant -> guard; rules -> guard [label=" licence / fallback"]; guard -> cls; }
+  js -> api [label=" HTTP POST (JSON)", color="#2f5bd3", penwidth=1.6];
+  pre -> parse; cls -> out [label=" results"]; out -> view [label=" JSON response", color="#2f5bd3", penwidth=1.6];
+}

@@ -1,0 +1,6 @@
+Engine,Clean sentences,Modified,Over-correction rate
+Rule-based (spaCy rules),55,0,0.0
+LanguageTool,55,1,0.018
+T5 pretrained (raw),55,2,0.036
+"Hybrid, no guard",55,2,0.036
+Hybrid + over-correction guard,55,0,0.0
