@@ -1,0 +1,56 @@
+id,source,category,input,gold
+T01,illustrative,Subject-verb agreement,She go to college every day.,She goes to college every day.
+T02,illustrative,Subject-verb agreement,He have completed the assignment.,He has completed the assignment.
+T03,illustrative,Subject-verb agreement,They was playing cricket.,They were playing cricket.
+T04,illustrative,Preposition,I am interested on NLP.,I am interested in NLP.
+T05,illustrative,Subject-verb agreement,Each student have submitted the report.,Each student has submitted the report.
+T06,illustrative,Subject-verb agreement,The results of the experiment is significant.,The results of the experiment are significant.
+T07,illustrative,Preposition,She discussed about the research proposal.,She discussed the research proposal.
+T08,illustrative,Article and determiner,He bought an university book.,He bought a university book.
+T09,illustrative,Verb tense and aspect,I have seen him yesterday.,I saw him yesterday.
+T10,illustrative,No error (control),The students completed their assignments.,The students completed their assignments.
+U01,unseen,Subject-verb agreement,My brother play football on Sundays.,My brother plays football on Sundays.
+U02,unseen,Subject-verb agreement,The list of items are on the desk.,The list of items is on the desk.
+U03,unseen,Subject-verb agreement,There is many reasons for this decision.,There are many reasons for this decision.
+U04,unseen,Subject-verb agreement,The teacher and the students was in the hall.,The teacher and the students were in the hall.
+U05,unseen,Verb tense and aspect,Last year we visit Kerala with our family.,Last year we visited Kerala with our family.
+U06,unseen,Verb tense and aspect,She has finished the project two days ago.,She finished the project two days ago.
+U07,unseen,Verb tense and aspect,"When I was a child, I play in the park every evening.","When I was a child, I played in the park every evening."
+U08,unseen,Verb tense and aspect,I am working in this company since 2019.,I have been working in this company since 2019.
+U09,unseen,Article and determiner,She is engineer at a software company.,She is an engineer at a software company.
+U10,unseen,Article and determiner,I saw a elephant at the zoo.,I saw an elephant at the zoo.
+U11,unseen,Article and determiner,He is a honest person.,He is an honest person.
+U12,unseen,Article and determiner,I bought new phone last week.,I bought a new phone last week.
+U13,unseen,Preposition,She is good in mathematics.,She is good at mathematics.
+U14,unseen,Preposition,We will discuss about the budget tomorrow.,We will discuss the budget tomorrow.
+U15,unseen,Preposition,He depends of his parents for money.,He depends on his parents for money.
+U16,unseen,Preposition,They arrived to the station late.,They arrived at the station late.
+U17,unseen,Pronoun agreement,The children hurt himself while playing.,The children hurt themselves while playing.
+U18,unseen,Pronoun agreement,The manager gave the files to Ravi and I.,The manager gave the files to Ravi and me.
+U19,unseen,Pronoun agreement,The students submitted his reports on time.,The students submitted their reports on time.
+U20,unseen,Pronoun agreement,Her and her sister are doctors.,She and her sister are doctors.
+U21,unseen,Word order,I go always to the gym after work.,I always go to the gym after work.
+U22,unseen,Word order,Can you tell me where is the bank?,Can you tell me where the bank is?
+U23,unseen,Word order,She speaks very well English.,She speaks English very well.
+U24,unseen,Word order,I like very much this song.,I like this song very much.
+U25,unseen,Singular/plural noun,I have three brother and one sister.,I have three brothers and one sister.
+U26,unseen,Singular/plural noun,She bought many book from the fair.,She bought many books from the fair.
+U27,unseen,Singular/plural noun,This is one of the best movie I have seen.,This is one of the best movies I have seen.
+U28,unseen,Singular/plural noun,Every students must carry an ID card.,Every student must carry an ID card.
+U29,unseen,Subject-verb agreement; Article and determiner,My father have a old car.,My father has an old car.
+U30,unseen,Verb tense and aspect; Singular/plural noun,Yesterday she go to the market and buy two kilo of rice.,Yesterday she went to the market and bought two kilos of rice.
+U31,unseen,Singular/plural noun; Subject-verb agreement,The informations you gave was very useful.,The information you gave was very useful.
+U32,unseen,Verb tense and aspect,I have watched that movie last week.,I watched that movie last week.
+C01,unseen,No error (control),I have already seen that movie.,I have already seen that movie.
+C02,unseen,No error (control),Everyone must bring their own laptop.,Everyone must bring their own laptop.
+C03,unseen,No error (control),The committee has approved the new policy.,The committee has approved the new policy.
+C04,unseen,No error (control),She plays the guitar beautifully.,She plays the guitar beautifully.
+C05,unseen,No error (control),Mathematics is my favourite subject.,Mathematics is my favourite subject.
+C06,unseen,No error (control),The data were collected over six months.,The data were collected over six months.
+C07,unseen,No error (control),Ravi and Priya are presenting the results tomorrow.,Ravi and Priya are presenting the results tomorrow.
+C08,unseen,No error (control),"If I were you, I would accept the offer.","If I were you, I would accept the offer."
+C09,unseen,No error (control),Neither the manager nor the employees were informed.,Neither the manager nor the employees were informed.
+C10,unseen,No error (control),"Although it was raining, the match continued.","Although it was raining, the match continued."
+C11,unseen,No error (control),The news is spreading quickly across the city.,The news is spreading quickly across the city.
+C12,unseen,No error (control),He has lived in Chennai for ten years.,He has lived in Chennai for ten years.
+C13,unseen,No error (control),Our team won the hackathon in Bengaluru last month.,Our team won the hackathon in Bengaluru last month.
